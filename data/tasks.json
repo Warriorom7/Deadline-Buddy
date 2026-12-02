@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "title": "Submit Python assignment",
+        "deadline": "2026-12-10",
+        "priority": "High",
+        "description": "Complete and submit the Python assignment.",
+        "completed": true,
+        "created_at": "2026-12-02T22:37:59.290044"
+    },
+    {
+        "id": 2,
+        "title": "Submit Python assignment",
+        "deadline": "2026-12-15",
+        "priority": "High",
+        "description": "Submit the Python assignment for FY B.Tech CSE.",
+        "completed": true,
+        "created_at": "2026-12-02T22:41:12.506500"
+    },
+    {
+        "id": 3,
+        "title": "Submit Data Structures lab record",
+        "deadline": "2026-12-18",
+        "priority": "High",
+        "description": "Submit the Data Structures lab record. Late submissions will not be accepted.",
+        "completed": false,
+        "created_at": "2026-12-02T22:47:06.478123"
+    }
+]
